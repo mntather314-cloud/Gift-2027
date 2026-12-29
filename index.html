@@ -166,7 +166,6 @@
         </div>
       </div>
 
-      <!-- ✏️ ضع ملفك الصوتي في مجلد audio وسمّه message.mp3 -->
       <audio id="audio" preload="metadata" src="message.mp3"></audio>
       <p class="audio-note" id="audioNote" hidden>
         لم يتم العثور على الملف الصوتي — أضف ملفك في <code>message.mp3</code>
@@ -199,15 +198,16 @@
 
   <div class="videos-grid">
     <figure class="video-item">
-      <video controls preload="metadata" playsinline poster="images/photo1.jpg">
+      <video controls preload="metadata" playsinline poster="/photo1.jpg">
         <source src="video1.mp4" type="video/mp4" />
+
       </video>
       <figcaption class="video-caption">فيديو أول</figcaption>
     </figure>
 
     <figure class="video-item">
-      <video controls preload="metadata" playsinline poster="images/photo2.jpg">
-        <source src="video2.mp4" type="video/mp4" />
+      <video controls preload="metadata" playsinline poster="/photo2.jpg">
+        <source src="video2.mp4" type="video/mp4" 
       </video>
       <figcaption class="video-caption">فيديو ثاني</figcaption>
     </figure>
